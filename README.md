@@ -54,14 +54,21 @@ When it came down to the polished look. I wanted the theme to align with the cha
   * The start button navigates to the character in her undergarments ready to be dressed.
 * Bad news was that:
   * Rendering the outfits did result in me losing time so there were only around four outfits to select in total which gives it less re-playability.
-  * I managed to upload one of my own rendered images for copilot to generate an image of Amy Rose in a y2k style outfit. It produced a nice looking design, but had a completely different style so I never really used it.
+  
+
+![user story 1 evidence](https://github.com/user-attachments/assets/b5e6470b-1658-4839-a75b-e5e968da3b53)
 
 2. **"As a year-7 student, I just wanted to look for a simple game that I can play on my mobile phone so that I don’t have to wait until I get home to play."**
 * For a younger student, they probably wanted to play on their phone during break or lunchtime. The website had been tested for different screen sizes.
 * The user will have an easier time playing the game on their phones as I double checked that the content is readable and the user can interact with it.
 
+![user story 2 evidence](https://github.com/user-attachments/assets/7765be97-00b7-4fa4-8c41-7ba431c29b81)
+
 3. **"As a young adult, I prefer to play these types of games with the visuals reminiscent of the Y2K era for nostalgic purposes."** 
-* Due to time constraints from poor work management. I had prioritised getting the main objectives completed firs
+* Due to time constraints from poor work management. I had prioritised getting the main objectives completed first.
+* I managed to upload one of my own rendered images for copilot to generate an image of Amy Rose in a y2k style outfit. It produced a nice looking design, but had a completely different style so I never really used it.
+
+![user story 3 evidence](https://github.com/user-attachments/assets/31726556-5e72-46f6-a010-28de769d4fa0)
 
 ## Features
 * Main menu
