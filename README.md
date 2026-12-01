@@ -102,6 +102,8 @@ Once I managed to find a colour scheme that was accessible-friendly. I started e
 
 ![Webpages with the colour scheme that I picked](https://github.com/user-attachments/assets/8e129a3f-18d1-4c75-af2a-927b3c6d8aaa)
 
+My Tutor had given me some advice for the visuals in terms of accessibility. By following their advice. I did a few things: Change the font for the paragraphs and buttons from ‘Unkempt’ to ‘Emilys candy’. The ‘Emilys candy’ font was clearer compared to the “Unkempt” font which solidified my decision. I also increased the opacity in the section elements. This was good for a stronger contrast between the body background image on repeat and the transparent. 
+
 ![New Look after feedback on the games accessibility flaws](https://github.com/user-attachments/assets/98534659-d67a-4ce7-ae3e-febc72ce0dbc)
 ![New look after feedback](https://github.com/user-attachments/assets/b9fd4f83-56ca-4a9f-8f5d-4c10d8bef781)
 
