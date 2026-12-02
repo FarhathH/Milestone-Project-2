@@ -54,14 +54,21 @@ When it came down to the polished look. I wanted the theme to align with the cha
   * The start button navigates to the character in her undergarments ready to be dressed.
 * Bad news was that:
   * Rendering the outfits did result in me losing time so there were only around four outfits to select in total which gives it less re-playability.
-  * I managed to upload one of my own rendered images for copilot to generate an image of Amy Rose in a y2k style outfit. It produced a nice looking design, but had a completely different style so I never really used it.
+  
+
+![user story 1 evidence](https://github.com/user-attachments/assets/b5e6470b-1658-4839-a75b-e5e968da3b53)
 
 2. **"As a year-7 student, I just wanted to look for a simple game that I can play on my mobile phone so that I don’t have to wait until I get home to play."**
 * For a younger student, they probably wanted to play on their phone during break or lunchtime. The website had been tested for different screen sizes.
 * The user will have an easier time playing the game on their phones as I double checked that the content is readable and the user can interact with it.
 
+![user story 2 evidence](https://github.com/user-attachments/assets/7765be97-00b7-4fa4-8c41-7ba431c29b81)
+
 3. **"As a young adult, I prefer to play these types of games with the visuals reminiscent of the Y2K era for nostalgic purposes."** 
-* Due to time constraints from poor work management. I had prioritised getting the main objectives completed firs
+* Due to time constraints from poor work management. I had prioritised getting the main objectives completed first.
+* I managed to upload one of my own rendered images for copilot to generate an image of Amy Rose in a y2k style outfit. It produced a nice looking design, but had a completely different style so I never really used it.
+
+![user story 3 evidence](https://github.com/user-attachments/assets/31726556-5e72-46f6-a010-28de769d4fa0)
 
 ## Features
 * Main menu
@@ -94,6 +101,8 @@ When I was closer to my deadline, I had double checked the main background sampl
 Once I managed to find a colour scheme that was accessible-friendly. I started editing the rose background image to have the colour scheme with a stronger colour contrast and applied it as a repeated background image with CSS.
 
 ![Webpages with the colour scheme that I picked](https://github.com/user-attachments/assets/8e129a3f-18d1-4c75-af2a-927b3c6d8aaa)
+
+My Tutor had given me some advice for the visuals in terms of accessibility. By following their advice. I did a few things: Change the font for the paragraphs and buttons from ‘Unkempt’ to ‘Emilys candy’. The ‘Emilys candy’ font was clearer compared to the “Unkempt” font which solidified my decision. I also increased the opacity in the section elements. This was good for a stronger contrast between the body background image on repeat and the transparent. 
 
 ![New Look after feedback on the games accessibility flaws](https://github.com/user-attachments/assets/98534659-d67a-4ce7-ae3e-febc72ce0dbc)
 ![New look after feedback](https://github.com/user-attachments/assets/b9fd4f83-56ca-4a9f-8f5d-4c10d8bef781)
