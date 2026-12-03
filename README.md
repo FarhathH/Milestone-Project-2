@@ -54,12 +54,13 @@ When it came down to the polished look. I wanted the theme to align with the cha
   * The start button navigates to the character in her undergarments ready to be dressed.
 * Bad news was that:
   * Rendering the outfits did result in me losing time so there were only around four outfits to select in total which gives it less re-playability.
-  
+  * I tried to compensate for that by making the outfit distinct from one another.
 
 ![user story 1 evidence](https://github.com/user-attachments/assets/b5e6470b-1658-4839-a75b-e5e968da3b53)
 
 2. **"As a year-7 student, I just wanted to look for a simple game that I can play on my mobile phone so that I don’t have to wait until I get home to play."**
 * For a younger student, they probably wanted to play on their phone during break or lunchtime. The website had been tested for different screen sizes.
+* For this, I relied on basic media queries in css to be able to change the layout of the webpage based on screen size.
 * The user will have an easier time playing the game on their phones as I double checked that the content is readable and the user can interact with it.
 
 ![user story 2 evidence](https://github.com/user-attachments/assets/7765be97-00b7-4fa4-8c41-7ba431c29b81)
@@ -110,9 +111,26 @@ My Tutor had given me some advice for the visuals in terms of accessibility. By 
 ## Testing → Bugs and Fixes
 I had decided to display the test results and solutions in a table rather than dozens of screenshots. I wanted to keep the tests, bugs and solutions tidied up so that other people could read up on what features were tested, the flaws they displayed and the solutions that I eventually found for each of them. Some of these were manual tests and some were done through HTML/CSS checker and lighthouse.
 
-![testing results page 1](https://github.com/user-attachments/assets/08378a4b-04c6-4f7a-bb3d-2c11b22247db)
-![testing results page 2](https://github.com/user-attachments/assets/3eadad77-0a18-49b7-81c0-99e81cde541f)
-![testing results page 3](https://github.com/user-attachments/assets/05c1edc6-bc5b-4eb3-9466-c1cd124b686d)
+![test results page 1](https://github.com/user-attachments/assets/02d92ef9-9390-4208-8a94-4402d4327f24)
+![test results page 2](https://github.com/user-attachments/assets/45253965-a46d-43c0-842b-992b892609c6)
+![test results page 3](https://github.com/user-attachments/assets/3073d2c3-b556-4151-a6a9-7eb96c0a9a18)
+![test results page 4](https://github.com/user-attachments/assets/ced6b878-3fac-4e8c-9fc9-88545159e971)
+![test results page 5](https://github.com/user-attachments/assets/31df333a-ae64-4868-8146-9715c276f0b5)
+![test results page 6](https://github.com/user-attachments/assets/9819908a-458b-48f3-aba8-ebc82c2c8395)
+![test results page 7](https://github.com/user-attachments/assets/762f5ccd-4bad-485f-b18b-d53af915820c)
+![test results page 8](https://github.com/user-attachments/assets/5ee71a41-2bca-473b-bbe0-ccac430a369a)
+![test results page 9](https://github.com/user-attachments/assets/4c3cfd28-a637-4471-8a2c-1a10649ea717)
+![test results page 10](https://github.com/user-attachments/assets/24610c0d-46de-4d11-88bd-516bb82ca7fc)
+![test results page 11](https://github.com/user-attachments/assets/d961e3f4-3297-40ed-887c-d19fdca2528e)
+![test results page 12](https://github.com/user-attachments/assets/c4617f2f-f2bc-43eb-8eb0-ce03b9d252ba)
+![test results page 13](https://github.com/user-attachments/assets/596c2124-6e9b-4424-b463-23a2b6642c26)
+![test results page 14](https://github.com/user-attachments/assets/865572a8-4faf-4309-8599-20d70872e332)
+![test results page 15](https://github.com/user-attachments/assets/196722eb-5ba9-405c-ad48-ab85e9ebb276)
+![test results page 16](https://github.com/user-attachments/assets/76c08f2e-78ea-4e73-a396-98d896589348)
+![test results page 17](https://github.com/user-attachments/assets/85d3fbfc-c0a6-4c8d-87be-1245e908ba1c)
+![test results page 18](https://github.com/user-attachments/assets/b0cecd68-f7ee-4dd9-86fe-b7cd64e8a106)
+![test results page 19](https://github.com/user-attachments/assets/9145a61f-6a09-4fb4-a04c-8762b03911f4)
+![test results page 20](https://github.com/user-attachments/assets/2f34a079-cfcd-446c-9303-4199620e8bdf)
 
 ## Deployment
 This project was made using VS Code and committed with GitHub Desktop majority of the time. Here are the steps to deploy the website on your own (if you already have the repository).
@@ -161,7 +179,8 @@ If you don’t have the repository yet, you will need to follow these steps to c
 * Everything produced was used with VS Code, GIMP etc.
 * Fonts taken from [Google Fonts](https://fonts.google.com/selection):
   * Cherry Bomb One (for the main headings)
-  * Unkempt (For general text) 
+  * Unkempt (Was used for general text)
+  * Emilys candy (currently used for text) 
 
 ## Future Features
 * Music volume settings
